@@ -60,6 +60,8 @@
     <loc>https://example.org/satzung/</loc>
     <lastmod>2020-09-17T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://example.org/aktuelles/</loc>
+  </url><url>
     <loc>https://example.org/categories/</loc>
   </url><url>
     <loc>https://example.org/datenschutz/</loc>
