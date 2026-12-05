@@ -12,6 +12,12 @@
     <loc>https://example.org/veroeffentlichungen/pressemeldungen/2026-11-14-lek-nrw-offenes-forum/</loc>
     <lastmod>2026-11-14T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://example.org/aktuelles/2026-12-02-kickoff-veranstaltung-digitalpreis/</loc>
+    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/aktuelles/</loc>
+    <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://example.org/veroeffentlichungen/pressemeldungen/</loc>
     <lastmod>2026-11-23T00:00:00+00:00</lastmod>
   </url><url>
@@ -59,8 +65,6 @@
   </url><url>
     <loc>https://example.org/satzung/</loc>
     <lastmod>2020-09-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://example.org/aktuelles/</loc>
   </url><url>
     <loc>https://example.org/categories/</loc>
   </url><url>
