@@ -10,9 +10,44 @@
 		
 		
 		
-			<lastBuildDate>Wed, 15 Mar 2023 11:00:00 -0700</lastBuildDate>
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Elternbefragung</title>
+				<link>https://example.org/tags/elternbefragung/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/tags/elternbefragung/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Grundschule</title>
+				<link>https://example.org/tags/grundschule/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/tags/grundschule/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Remscheid</title>
+				<link>https://example.org/tags/remscheid/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/tags/remscheid/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Schulübergang</title>
+				<link>https://example.org/tags/schul%C3%BCbergang/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/tags/schul%C3%BCbergang/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Weiterführende Schule</title>
+				<link>https://example.org/tags/weiterf%C3%BChrende-schule/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/tags/weiterf%C3%BChrende-schule/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Blue</title>
 				<link>https://example.org/tags/blue/</link>

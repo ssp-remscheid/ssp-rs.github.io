@@ -10,6 +10,22 @@
 		
 		
 		
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
 			<atom:link href="https://example.org/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Bildung</title>
+				<link>https://example.org/categories/bildung/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/bildung/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Schule</title>
+				<link>https://example.org/categories/schule/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/categories/schule/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>

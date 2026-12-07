@@ -12,10 +12,43 @@
     <loc>https://example.org/veroeffentlichungen/pressemeldungen/2026-11-14-lek-nrw-offenes-forum/</loc>
     <lastmod>2026-11-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://example.org/aktuelles/2026-12-02-kickoff-veranstaltung-digitalpreis/</loc>
+    <loc>https://example.org/categories/bildung/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/categories/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/elternbefragung/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/schuluebergang/2027-elternbefragung/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/grundschule/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/remscheid/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/categories/schule/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/schuluebergang/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/schul%C3%BCbergang/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/tags/weiterf%C3%BChrende-schule/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://example.org/digitalisierungspreis/2026-2027-kickoff-veranstaltung/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://example.org/aktuelles/</loc>
+    <loc>https://example.org/digitalisierungspreis/</loc>
     <lastmod>2026-12-02T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://example.org/veroeffentlichungen/pressemeldungen/</loc>
@@ -51,9 +84,6 @@
     <loc>https://example.org/tags/red/</loc>
     <lastmod>2023-03-15T11:00:00-07:00</lastmod>
   </url><url>
-    <loc>https://example.org/tags/</loc>
-    <lastmod>2023-03-15T11:00:00-07:00</lastmod>
-  </url><url>
     <loc>https://example.org/posts/post-2/</loc>
     <lastmod>2023-02-15T10:00:00-07:00</lastmod>
   </url><url>
@@ -66,7 +96,7 @@
     <loc>https://example.org/satzung/</loc>
     <lastmod>2020-09-17T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://example.org/categories/</loc>
+    <loc>https://example.org/aktuelles/</loc>
   </url><url>
     <loc>https://example.org/datenschutz/</loc>
   </url><url>

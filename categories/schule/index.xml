@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Schule on Stadtschulpflegschaft Remscheid</title>
+		<link>https://example.org/categories/schule/</link>
+		<description>Recent content in Schule on Stadtschulpflegschaft Remscheid</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://example.org/categories/schule/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Elternbefragung zum Schulübergang 2027</title>
+				<link>https://example.org/schuluebergang/2027-elternbefragung/</link>
+				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://example.org/schuluebergang/2027-elternbefragung/</guid>
+				<description>&lt;p&gt;Im Januar 2027 sind Eltern von Schülerinnen und Schülern der Jahrgänge 1 bis 6 eingeladen, an der Remscheider Elternbefragung zum Übergang von der Grundschule auf die weiterführende Schule teilzunehmen.&lt;/p&gt;&#xA;&lt;h2 id=&#34;jetzt-informieren&#34;&gt;Jetzt informieren&lt;/h2&gt;&#xA;&lt;p&gt;Weitere Informationen zur Befragung sowie die Möglichkeit zur Teilnahme finden Sie unter:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://elternbefragung-remscheid.org&#34;&gt;https://elternbefragung-remscheid.org&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Wir empfehlen allen Familien, die Gelegenheit zu nutzen und ihre Erfahrungen und Erwartungen einzubringen. Jede Teilnahme trägt dazu bei, die Übergänge zwischen den Schulformen noch besser zu gestalten.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
