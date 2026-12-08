@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Schulübergang on Stadtschulpflegschaft Remscheid</title>
-		<link>https://example.org/schuluebergang/</link>
+		<link>https://ssp-rs.de/schuluebergang/</link>
 		<description>Recent content in Schulübergang on Stadtschulpflegschaft Remscheid</description>
 		<generator>Hugo</generator>
-		<language>en-US</language>
+		<language>de-DE</language>
 		
 		
 		
 		
 			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/schuluebergang/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://ssp-rs.de/schuluebergang/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Elternbefragung zum Schulübergang 2027</title>
-				<link>https://example.org/schuluebergang/2027-elternbefragung/</link>
+				<link>https://ssp-rs.de/schuluebergang/2027-elternbefragung/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/schuluebergang/2027-elternbefragung/</guid>
+				<guid>https://ssp-rs.de/schuluebergang/2027-elternbefragung/</guid>
 				<description>&lt;p&gt;Im Januar 2027 sind Eltern von Schülerinnen und Schülern der Jahrgänge 1 bis 6 eingeladen, an der Remscheider Elternbefragung zum Übergang von der Grundschule auf die weiterführende Schule teilzunehmen.&lt;/p&gt;&#xA;&lt;h2 id=&#34;jetzt-informieren&#34;&gt;Jetzt informieren&lt;/h2&gt;&#xA;&lt;p&gt;Weitere Informationen zur Befragung sowie die Möglichkeit zur Teilnahme finden Sie unter:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://elternbefragung-remscheid.org&#34;&gt;https://elternbefragung-remscheid.org&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Wir empfehlen allen Familien, die Gelegenheit zu nutzen und ihre Erfahrungen und Erwartungen einzubringen. Jede Teilnahme trägt dazu bei, die Übergänge zwischen den Schulformen noch besser zu gestalten.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Schulanmeldung 2026: Offener Brief und Antwort des Oberbürgermeisters</title>
-				<link>https://example.org/schuluebergang/2026-offener-brief/</link>
+				<link>https://ssp-rs.de/schuluebergang/2026-offener-brief/</link>
 				<pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/schuluebergang/2026-offener-brief/</guid>
+				<guid>https://ssp-rs.de/schuluebergang/2026-offener-brief/</guid>
 				<description>&lt;p&gt;Auf dieser Seite ist die Dokumentation der Korrespondenz zur Schulplatzsituation in Remscheid zusammengetragen.&lt;/p&gt;&#xA;&lt;h1 id=&#34;chronologie&#34;&gt;Chronologie&lt;/h1&gt;&#xA;&lt;h2 id=&#34;04032026--anschreiben-an-den-oberbürgermeister-sven-wolf&#34;&gt;04.03.2026 – Anschreiben an den Oberbürgermeister Sven Wolf&lt;/h2&gt;&#xA;&lt;p&gt;Kurze Einordnung, warum das Schreiben versendet wurde.&lt;/p&gt;&#xA;&lt;details&gt;&#xA;&lt;summary&gt;Textversion anzeigen&lt;/summary&gt;&#xA;&lt;p&gt;Sehr geehrter Herr Oberbürgermeister Sven Wolf,&lt;/p&gt;&#xA;&lt;p&gt;wie Sie in den vergangenen Tagen sicherlich wahrgenommen haben, herrscht in der Elternschaft großer Unmut über die diesjährigen Schulanmeldungen an den weiterführenden Schulen in Remscheid. Wie in jedem Jahr kam es erneut zu einer deutlichen Übernachfrage an der Sophie-Scholl-Gesamtschule sowie am Röntgen-Gymnasium.&lt;/p&gt;</description>
 			</item>
 	</channel>

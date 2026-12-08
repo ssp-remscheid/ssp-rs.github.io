@@ -2,50 +2,64 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Stadtschulpflegschaft Remscheid</title>
-		<link>https://example.org/tags/</link>
+		<link>https://ssp-rs.de/tags/</link>
 		<description>Recent content in Tags on Stadtschulpflegschaft Remscheid</description>
 		<generator>Hugo</generator>
-		<language>en-US</language>
+		<language>de-DE</language>
 		
 		
 		
 		
 			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://ssp-rs.de/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Elternbefragung</title>
-				<link>https://example.org/tags/elternbefragung/</link>
+				<link>https://ssp-rs.de/tags/elternbefragung/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/elternbefragung/</guid>
+				<guid>https://ssp-rs.de/tags/elternbefragung/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Grundschule</title>
-				<link>https://example.org/tags/grundschule/</link>
+				<link>https://ssp-rs.de/tags/grundschule/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/grundschule/</guid>
+				<guid>https://ssp-rs.de/tags/grundschule/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Remscheid</title>
-				<link>https://example.org/tags/remscheid/</link>
+				<link>https://ssp-rs.de/tags/remscheid/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/remscheid/</guid>
+				<guid>https://ssp-rs.de/tags/remscheid/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Schulübergang</title>
-				<link>https://example.org/tags/schul%C3%BCbergang/</link>
+				<link>https://ssp-rs.de/tags/schul%C3%BCbergang/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/schul%C3%BCbergang/</guid>
+				<guid>https://ssp-rs.de/tags/schul%C3%BCbergang/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Weiterführende Schule</title>
-				<link>https://example.org/tags/weiterf%C3%BChrende-schule/</link>
+				<link>https://ssp-rs.de/tags/weiterf%C3%BChrende-schule/</link>
 				<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/weiterf%C3%BChrende-schule/</guid>
+				<guid>https://ssp-rs.de/tags/weiterf%C3%BChrende-schule/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Bildung</title>
+				<link>https://ssp-rs.de/tags/bildung/</link>
+				<pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate>
+				<guid>https://ssp-rs.de/tags/bildung/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kommunalwahl-2025</title>
+				<link>https://ssp-rs.de/tags/kommunalwahl-2025/</link>
+				<pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate>
+				<guid>https://ssp-rs.de/tags/kommunalwahl-2025/</guid>
 				<description></description>
 			</item>
 	</channel>
