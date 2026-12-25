@@ -10,9 +10,30 @@
 		
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://ssp-rs.de/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Auszeit</title>
+				<link>https://ssp-rs.de/tags/auszeit/</link>
+				<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ssp-rs.de/tags/auszeit/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Übergang</title>
+				<link>https://ssp-rs.de/tags/%C3%BCbergang/</link>
+				<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ssp-rs.de/tags/%C3%BCbergang/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Weihnachtsferien</title>
+				<link>https://ssp-rs.de/tags/weihnachtsferien/</link>
+				<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ssp-rs.de/tags/weihnachtsferien/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Elternbefragung</title>
 				<link>https://ssp-rs.de/tags/elternbefragung/</link>
